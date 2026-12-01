@@ -1,12 +1,12 @@
 {
  "package": "ua.andriy.audioknyhy",
  "name": "Аудіокниги",
- "versionCode": 2,
- "versionName": "1.0.1",
- "apk": "https://github.com/andriyshapochnik23-stack/andriy-apps/releases/download/audioknyhy-1.0.1/Audioknyhy-1.0.1.apk",
- "sha256": "8a0f86861322678ab68cd13acb3dc27f850cce0c948b70169ac4a8fc3e712044",
- "size": 1790344,
+ "versionCode": 3,
+ "versionName": "1.1.0",
+ "apk": "https://github.com/andriyshapochnik23-stack/andriy-apps/releases/download/audioknyhy-1.1.0/Audioknyhy-1.1.0.apk",
+ "sha256": "2ec8a04774a287b13d58b08fa9b35c7aa657ca2986ee52b3277cff9ed2e2c09e",
+ "size": 1799696,
  "cert": "559352a5b2be4b69f84e1717fa4ea80f905a1a1087bb0b091ff1b620dc90258f",
- "changelog": "Виправлено перемотку: смуга тепер перемотує точно в межах поточного розділу і не стрибає назад, кнопки ±15/±30 с правильно переходять між розділами й не вилітають за кінець книги.",
- "date": "2026-11-27"
+ "changelog": "Синхронізація з ПК: бібліотека, позиція й швидкість кожної книги. Налаштування → СИНХРОНІЗАЦІЯ З ПК → ЗНАЙТИ ПК → код з програми на ПК → ПІДКЛЮЧИТИ. Без ПК усе працює як раніше.",
+ "date": "2026-12-01"
 }
