@@ -1,12 +1,12 @@
 {
  "package": "ua.andriy.audioknyhy",
  "name": "Аудіокниги",
- "versionCode": 3,
- "versionName": "1.1.0",
- "apk": "https://github.com/andriyshapochnik23-stack/andriy-apps/releases/download/audioknyhy-1.1.0/Audioknyhy-1.1.0.apk",
- "sha256": "2ec8a04774a287b13d58b08fa9b35c7aa657ca2986ee52b3277cff9ed2e2c09e",
- "size": 1799696,
+ "versionCode": 4,
+ "versionName": "1.2.0",
+ "apk": "https://github.com/andriyshapochnik23-stack/andriy-apps/releases/download/audioknyhy-1.2.0/Audioknyhy-1.2.0.apk",
+ "sha256": "ad569c260cc5d7cdc3fb82ccd5be93015a4c3ab9601ce445d5f9a78b11bcb9b2",
+ "size": 1814004,
  "cert": "559352a5b2be4b69f84e1717fa4ea80f905a1a1087bb0b091ff1b620dc90258f",
- "changelog": "Синхронізація з ПК: бібліотека, позиція й швидкість кожної книги. Налаштування → СИНХРОНІЗАЦІЯ З ПК → ЗНАЙТИ ПК → код з програми на ПК → ПІДКЛЮЧИТИ. Без ПК усе працює як раніше.",
- "date": "2026-12-01"
+ "changelog": "Аудіокниги 1.2.0\n• Нові сайти: poleknig.com і booklis.com — просто вставте посилання на книгу.\n• Poleknig: повна книга з розділами, обкладинкою, автором і читцем; фонове відтворення, збереження прогресу, швидкість, таймер сну. Посилання на серію (/series/…) показує список книг серії — оберіть потрібну.\n• Booklis: на сайті доступний лише ознайомчий фрагмент (1 хв) — додається з попередженням; повна книга там тільки в офіційному застосунку.\n• Автоматичне оновлення посилань на аудіо для цих сайтів без WebView.",
+ "date": "2026-12-06"
 }
