@@ -1,12 +1,12 @@
 {
  "package": "ua.andriy.audioknyhy",
  "name": "Аудіокниги",
- "versionCode": 6,
- "versionName": "1.3.1",
- "apk": "https://github.com/andriyshapochnik23-stack/andriy-apps/releases/download/audioknyhy-1.3.1/Audioknyhy-1.3.1.apk",
- "sha256": "352c1712e54e576b3f9e5208b388ef2db9f6cee65f4b43fa20967f712907695c",
- "size": 1819608,
+ "versionCode": 7,
+ "versionName": "1.3.2",
+ "apk": "https://github.com/andriyshapochnik23-stack/andriy-apps/releases/download/audioknyhy-1.3.2/Audioknyhy-1.3.2.apk",
+ "sha256": "16ad0c06439a5ef3ac19b951fb4509a3bf59d57abaed0ec2c828f9596cef00eb",
+ "size": 1835172,
  "cert": "559352a5b2be4b69f84e1717fa4ea80f905a1a1087bb0b091ff1b620dc90258f",
- "changelog": "Аудіокниги 1.3.1\n• Приватна бібліотека з власного сервера (box) через Tailscale: вставте посилання виду http://100.113.193.58:8765/index.json — з'явиться список книг, або …/b/<id>/book.json для однієї книги.\n• Книги, що ще докачуються на сервері, грають по готових розділах: коли доходить до останнього готового розділу, застосунок сам підтягує нові й продовжує без перезапуску.\n• Прогрес, фонове відтворення, швидкість і закладки — як в інших книгах.\n• Раніше (1.3.0): uknig.com, підказка про VPN, фільтр за читцем у списку серії.",
- "date": "2026-12-08"
+ "changelog": "Книги з box кешуються у пам'ять телефона й грають з файлів — без обривів, коли box засинає. У плеєрі: стан кешу, «ВИДАЛИТИ З ПАМ'ЯТІ», «ТІЛЬКИ WI-FI».",
+ "date": "2026-12-09"
 }
