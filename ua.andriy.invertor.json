@@ -1,0 +1,12 @@
+{
+ "package": "ua.andriy.invertor",
+ "name": "Інвертор",
+ "versionCode": 1,
+ "versionName": "1.0",
+ "apk": "https://github.com/andriyshapochnik23-stack/andriy-apps/releases/download/invertor-1.0/Invertor-1.0.apk",
+ "sha256": "987376e213dc04419eafa0256694f5b26d3f34933fa0b4ba8b78762b05e2014a",
+ "size": 1097592,
+ "cert": "39ae1d9ae074c724a11b27b62e518721920c5404a3f44da30eb07fcc2fabdc19",
+ "changelog": "Перша версія: живі дані інвертора (АКБ, сонце, навантаження, мережа, температури), енергія за день/місяць/рік, графіки, налаштування інвертора з підтвердженням перед записом, віджет на робочий стіл.",
+ "date": "2026-12-09"
+}

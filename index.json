@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T16:36:05+00:00",
+ "updated": "2026-12-09T18:15:13+00:00",
  "apps": [
   {
    "package": "ua.andriy.audioknyhy",
@@ -36,6 +36,18 @@
    "cert": "ec0f41986b10c366fe03b0f511ca929c1f22c2f7ca90102aaaa8dfc134d65f1c",
    "changelog": "Набір іконок «Точки» у стилі Nothing.",
    "date": "2026-11-26"
+  },
+  {
+   "package": "ua.andriy.invertor",
+   "name": "Інвертор",
+   "versionCode": 1,
+   "versionName": "1.0",
+   "apk": "https://github.com/andriyshapochnik23-stack/andriy-apps/releases/download/invertor-1.0/Invertor-1.0.apk",
+   "sha256": "987376e213dc04419eafa0256694f5b26d3f34933fa0b4ba8b78762b05e2014a",
+   "size": 1097592,
+   "cert": "39ae1d9ae074c724a11b27b62e518721920c5404a3f44da30eb07fcc2fabdc19",
+   "changelog": "Перша версія: живі дані інвертора (АКБ, сонце, навантаження, мережа, температури), енергія за день/місяць/рік, графіки, налаштування інвертора з підтвердженням перед записом, віджет на робочий стіл.",
+   "date": "2026-12-09"
   },
   {
    "package": "ua.andriy.pult",
