@@ -1,12 +1,12 @@
 {
  "package": "ua.andriy.invertor",
  "name": "Інвертор",
- "versionCode": 4,
- "versionName": "1.1.1",
- "apk": "https://github.com/andriyshapochnik23-stack/andriy-apps/releases/download/invertor-1.1.1/Invertor-1.1.1.apk",
- "sha256": "ef5941e7a800a512aca582f5b2a162d573df73c59913ed3abf6eeae291d956dc",
- "size": 1170728,
+ "versionCode": 5,
+ "versionName": "1.1.2",
+ "apk": "https://github.com/andriyshapochnik23-stack/andriy-apps/releases/download/invertor-1.1.2/Invertor-1.1.2.apk",
+ "sha256": "b9a1168ac6bf95cbd574389284ca870803572fe5c1c057f02f8114ddf486ea4f",
+ "size": 1171896,
  "cert": "39ae1d9ae074c724a11b27b62e518721920c5404a3f44da30eb07fcc2fabdc19",
- "changelog": "Картка батареї на головній: коли BMS на зв'язку або є її дані не старші за добу, SOC, ємність і залишок (Аг) беруться з BMS (з підписом «З BMS»), інакше — з інвертора",
+ "changelog": "Картка «БАТАРЕЯ» на ЗАРАЗ показує реальні дані з BMS: коли BMS на зв'язку — SOC, заряд/розряд, потужність, напруга, струм і ємність беруться з BMS, заголовок «БАТАРЕЯ · BMS». Без зв'язку з BMS ємність усе одно з BMS, SOC з BMS якщо дані не старші доби, а потужність, напруга і струм — живі з інвертора",
  "date": "2026-12-17"
 }
