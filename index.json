@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T06:51:56+00:00",
+ "updated": "2026-12-17T12:47:12+00:00",
  "apps": [
   {
    "package": "ua.andriy.audioknyhy",
@@ -40,14 +40,14 @@
   {
    "package": "ua.andriy.invertor",
    "name": "Інвертор",
-   "versionCode": 2,
-   "versionName": "1.0.1",
-   "apk": "https://github.com/andriyshapochnik23-stack/andriy-apps/releases/download/invertor-1.0.1/Invertor-1.0.1.apk",
-   "sha256": "864876e8ce4860a5afdf68f2ab05163aefab2f2e61fc26dd4313b737cdcf2275",
-   "size": 1101476,
+   "versionCode": 3,
+   "versionName": "1.1.0",
+   "apk": "https://github.com/andriyshapochnik23-stack/andriy-apps/releases/download/invertor-1.1.0/Invertor-1.1.0.apk",
+   "sha256": "254d3602126737f12181037999d7e1e307109915b3fc8f86dc8eb9be05eda842",
+   "size": 1169240,
    "cert": "39ae1d9ae074c724a11b27b62e518721920c5404a3f44da30eb07fcc2fabdc19",
-   "changelog": "Виправлено: серійник донгла (DT…) тепер перетворюється на серійник інвертора, хибний серійник замінюється знайденим автоматично; зрозумілі помилки хмари українською. Розшифровка попереджень і аварій (наприклад W027 — акумулятор не підключений). Коротші підписи в картках без переносів; не показую температуру АКБ без датчика, нульову повну потужність і дубль генератора. Графік: імпорт з мережі тепер додатний.",
-   "date": "2026-12-10"
+   "changelog": "Батарея JK BMS по Bluetooth: комірки (мін/макс, Δ), SOC, потужність, Ah, цикли, температури, балансир і тривоги українською; налаштування BMS — лише перегляд. Телефон сам тримає з'єднання й перепідключається, кнопка «ВІДПУСТИТИ BMS» на 10 хв для застосунку JK, останні дані зберігаються.",
+   "date": "2026-12-17"
   },
   {
    "package": "ua.andriy.pult",
