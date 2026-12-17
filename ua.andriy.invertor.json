@@ -1,12 +1,12 @@
 {
  "package": "ua.andriy.invertor",
  "name": "Інвертор",
- "versionCode": 3,
- "versionName": "1.1.0",
- "apk": "https://github.com/andriyshapochnik23-stack/andriy-apps/releases/download/invertor-1.1.0/Invertor-1.1.0.apk",
- "sha256": "254d3602126737f12181037999d7e1e307109915b3fc8f86dc8eb9be05eda842",
- "size": 1169240,
+ "versionCode": 4,
+ "versionName": "1.1.1",
+ "apk": "https://github.com/andriyshapochnik23-stack/andriy-apps/releases/download/invertor-1.1.1/Invertor-1.1.1.apk",
+ "sha256": "ef5941e7a800a512aca582f5b2a162d573df73c59913ed3abf6eeae291d956dc",
+ "size": 1170728,
  "cert": "39ae1d9ae074c724a11b27b62e518721920c5404a3f44da30eb07fcc2fabdc19",
- "changelog": "Батарея JK BMS по Bluetooth: комірки (мін/макс, Δ), SOC, потужність, Ah, цикли, температури, балансир і тривоги українською; налаштування BMS — лише перегляд. Телефон сам тримає з'єднання й перепідключається, кнопка «ВІДПУСТИТИ BMS» на 10 хв для застосунку JK, останні дані зберігаються.",
+ "changelog": "Картка батареї на головній: коли BMS на зв'язку або є її дані не старші за добу, SOC, ємність і залишок (Аг) беруться з BMS (з підписом «З BMS»), інакше — з інвертора",
  "date": "2026-12-17"
 }
