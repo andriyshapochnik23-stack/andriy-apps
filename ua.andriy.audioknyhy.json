@@ -1,12 +1,12 @@
 {
  "package": "ua.andriy.audioknyhy",
  "name": "Аудіокниги",
- "versionCode": 9,
- "versionName": "1.5.0",
- "apk": "https://github.com/andriyshapochnik23-stack/andriy-apps/releases/download/audioknyhy-1.5.0/Audioknyhy-1.5.0.apk",
- "sha256": "8fa30a662ef457ba539d41cc91bd4f9a85d5fb4134447bb40e9dcaa243080b6f",
- "size": 2758707,
+ "versionCode": 10,
+ "versionName": "1.6.0",
+ "apk": "https://github.com/andriyshapochnik23-stack/andriy-apps/releases/download/audioknyhy-1.6.0/Audioknyhy-1.6.0.apk",
+ "sha256": "6d2203491e9c19caa9a5011a85a6cb120e790134b06f41f7c661148a54fea2f3",
+ "size": 2766191,
  "cert": "559352a5b2be4b69f84e1717fa4ea80f905a1a1087bb0b091ff1b620dc90258f",
- "changelog": "Бібліотека тепер у двох розділах: «НЕ ПРОЧИТАНІ» (остання слухана — нагорі, з червоною рамкою) і «ПРОЧИТАНІ». Книга стає прочитаною, коли дограє до кінця; вручну — довгий тап по книзі.",
- "date": "2026-12-15"
+ "changelog": "Завантаження книг тепер лише за твоїм вибором: «ЗАВАНТАЖИТИ» на картці книги, у меню довгого тапу чи в плеєрі; нічого не качається само. «ЗУПИНИТИ» одразу припиняє завантаження, «ЗУПИНИТИ ВСЕ» — і в сповіщенні. Екран «ЗАВАНТАЖЕННЯ» — вибір кількох книг одразу. Готові розділи лишаються, продовження докачує з того ж місця.",
+ "date": "2026-12-18"
 }
