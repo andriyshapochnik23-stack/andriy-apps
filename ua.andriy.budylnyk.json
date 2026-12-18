@@ -1,12 +1,12 @@
 {
  "package": "ua.andriy.budylnyk",
  "name": "Будильник",
- "versionCode": 8,
- "versionName": "1.6",
- "apk": "https://github.com/andriyshapochnik23-stack/andriy-apps/releases/download/budylnyk-1.6/Budylnyk-1.6.apk",
- "sha256": "d9e27867ec318965cd8b2cadf5df65a5dd44d305cd858a38959e98e3e112f98b",
- "size": 1500412,
+ "versionCode": 9,
+ "versionName": "1.6.1",
+ "apk": "https://github.com/andriyshapochnik23-stack/andriy-apps/releases/download/budylnyk-1.6.1/Budylnyk-1.6.1.apk",
+ "sha256": "b1d8a2420710a60cf46ea744a6127ee7a67b7cf7be8154365473b7ba912b283b",
+ "size": 1504016,
  "cert": "46ab5ae2f50da632e0a703fb2e28a18842d986179c77e2211ccc57d61cdea3ef",
- "changelog": "Пропустити день: усі будильники мовчать у вибраний день (кнопка на головній, тап по дню в ГРАФІКУ або цілий період — відпустка), графік роботи не змінюється; пропущені дні позначені в календарі, можна скасувати",
- "date": "2026-11-26"
+ "changelog": "Виправлено: мелодія будильника більше не змінюється після перезавантаження (копія мелодії зберігається в додатку), гучність не перевищує вибрану навіть якщо система не дає її знизити; у журналі видно, який звук грав і яка була гучність; резервна копія налаштувань",
+ "date": "2026-12-18"
 }
