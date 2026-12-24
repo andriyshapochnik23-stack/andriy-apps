@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-22T12:13:21+02:00",
+ "updated": "2026-12-24T21:37:24+02:00",
  "apps": [
   {
    "package": "ua.andriy.audioknyhy",
    "name": "Аудіокниги",
-   "versionCode": 11,
-   "versionName": "1.7.0",
-   "apk": "https://github.com/andriyshapochnik23-stack/andriy-apps/releases/download/audioknyhy-1.7.0/Audioknyhy-1.7.0.apk",
-   "sha256": "b4801ed464fe853516f3a5160d9ec795d7f06b2d67c97cf4fc53c8d4bab2ef60",
-   "size": 2773847,
+   "versionCode": 13,
+   "versionName": "1.7.2",
+   "apk": "https://github.com/andriyshapochnik23-stack/andriy-apps/releases/download/audioknyhy-1.7.2/Audioknyhy-1.7.2.apk",
+   "sha256": "009d0f6fe7271f637b07ae87884275c3f8c3b100181da88369cffd6a4093ebbd",
+   "size": 2874246,
    "cert": "559352a5b2be4b69f84e1717fa4ea80f905a1a1087bb0b091ff1b620dc90258f",
-   "changelog": "Імпорт книг із черги ChatGPT, перевірка при відкритті та кожні 2 хвилини у відкритому застосунку.",
-   "date": "2026-12-22"
+   "changelog": "Автоматична синхронізація з ПК кожні 30 секунд у відкритому застосунку, при поверненні Wi-Fi та у фоні. Повторні спроби при недоступності ПК та автоматичне відновлення після обмеження запитів.",
+   "date": "2026-12-24"
   },
   {
    "package": "ua.andriy.budylnyk",
