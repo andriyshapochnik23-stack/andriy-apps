@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-24T21:37:24+02:00",
+ "updated": "2026-12-26T01:09:56+02:00",
  "apps": [
   {
    "package": "ua.andriy.audioknyhy",
    "name": "Аудіокниги",
-   "versionCode": 13,
-   "versionName": "1.7.2",
-   "apk": "https://github.com/andriyshapochnik23-stack/andriy-apps/releases/download/audioknyhy-1.7.2/Audioknyhy-1.7.2.apk",
-   "sha256": "009d0f6fe7271f637b07ae87884275c3f8c3b100181da88369cffd6a4093ebbd",
-   "size": 2874246,
+   "versionCode": 14,
+   "versionName": "1.7.3",
+   "apk": "https://github.com/andriyshapochnik23-stack/andriy-apps/releases/download/audioknyhy-1.7.3/Audioknyhy-1.7.3.apk",
+   "sha256": "846e0ebed6200682064369845aca76790db2d99e0def1fb56bfcd978e0a85d2e",
+   "size": 2874410,
    "cert": "559352a5b2be4b69f84e1717fa4ea80f905a1a1087bb0b091ff1b620dc90258f",
-   "changelog": "Автоматична синхронізація з ПК кожні 30 секунд у відкритому застосунку, при поверненні Wi-Fi та у фоні. Повторні спроби при недоступності ПК та автоматичне відновлення після обмеження запитів.",
-   "date": "2026-12-24"
+   "changelog": "Таймер сну: 75, 90, 105 і 120 хвилин, з кроком 15 хвилин. Збережено плавне затихання та режим до кінця розділу.",
+   "date": "2026-12-26"
   },
   {
    "package": "ua.andriy.budylnyk",
