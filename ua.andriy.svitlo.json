@@ -1,12 +1,12 @@
 {
  "package": "ua.andriy.svitlo",
  "name": "Світло",
- "versionCode": 12,
- "versionName": "3.7",
- "apk": "https://github.com/andriyshapochnik23-stack/andriy-apps/releases/download/svitlo-3.7/Svitlo-3.7.apk",
- "sha256": "63cc1447a4d654469f8ca1a0e7f2447b978585d6cab4668fa2bb91d40b34b9f4",
- "size": 1206008,
+ "versionCode": 13,
+ "versionName": "3.8",
+ "apk": "https://github.com/andriyshapochnik23-stack/andriy-apps/releases/download/svitlo-3.8/Svitlo-3.8.apk",
+ "sha256": "93215417a6c6145434a88213418393078d7444470934319bd0df6bfed8e24fb8",
+ "size": 1214720,
  "cert": "c14412f6b4ebb010957a127405dcadf4e4652a9835104373553b2d3474afb744",
- "changelog": "Перемикач черг на головній: одним дотиком графік основної черги або другої (типово 6.1). Довге натискання на перемикач або Опції — змінити другу чергу. Сповіщення, віджет і нагадування лишаються за основною чергою.",
- "date": "2026-12-17"
+ "changelog": "Окремі графіки плану та факту за інвертором, історія, підсумки й невідомі проміжки без телеметрії.",
+ "date": "2026-12-26"
 }
