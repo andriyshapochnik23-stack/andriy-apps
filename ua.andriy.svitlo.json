@@ -1,12 +1,12 @@
 {
  "package": "ua.andriy.svitlo",
  "name": "Світло",
- "versionCode": 13,
- "versionName": "3.8",
- "apk": "https://github.com/andriyshapochnik23-stack/andriy-apps/releases/download/svitlo-3.8/Svitlo-3.8.apk",
- "sha256": "93215417a6c6145434a88213418393078d7444470934319bd0df6bfed8e24fb8",
- "size": 1214720,
+ "versionCode": 14,
+ "versionName": "3.8.1",
+ "apk": "https://github.com/andriyshapochnik23-stack/andriy-apps/releases/download/svitlo-3.8.1/Svitlo-3.8.1.apk",
+ "sha256": "fb8d94c6b6f4885457a2856119940c0ce644874e3234886d4e38571fb55dab13",
+ "size": 1214724,
  "cert": "c14412f6b4ebb010957a127405dcadf4e4652a9835104373553b2d3474afb744",
- "changelog": "Окремі графіки плану та факту за інвертором, історія, підсумки й невідомі проміжки без телеметрії.",
+ "changelog": "На головному екрані фактичні підсумки переміщено над погодою.",
  "date": "2026-12-26"
 }
