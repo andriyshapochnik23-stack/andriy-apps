@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T15:57:11+02:00",
+ "updated": "2026-12-27T20:08:01+02:00",
  "apps": [
   {
    "package": "ua.andriy.audioknyhy",
@@ -40,14 +40,14 @@
   {
    "package": "ua.andriy.invertor",
    "name": "Інвертор",
-   "versionCode": 7,
-   "versionName": "1.1.4",
-   "apk": "https://github.com/andriyshapochnik23-stack/andriy-apps/releases/download/invertor-1.1.4/Invertor-1.1.4.apk",
-   "sha256": "6c8352e53aa0f423fb019579f8c44bf315d5dbdc6e7c41b0ff7e88608bd41bc6",
-   "size": 1271104,
+   "versionCode": 8,
+   "versionName": "1.2.0",
+   "apk": "https://github.com/andriyshapochnik23-stack/andriy-apps/releases/download/invertor-1.2.0/Invertor-1.2.0.apk",
+   "sha256": "73a5d855257af607970759d249ec1596b736f09be4fc5cc313d414ae0b361adc",
+   "size": 1290516,
    "cert": "39ae1d9ae074c724a11b27b62e518721920c5404a3f44da30eb07fcc2fabdc19",
-   "changelog": "Фактичний стан мережі за вхідною напругою, збереження історії та передача її лише додатку Світло. Фонове опитування без зміни налаштувань інвертора.",
-   "date": "2026-12-26"
+   "changelog": "Розумне заряджання: модель LF105, діагностика, локальні резервні копії й підтвердження ручних записів повторним читанням. Автоматичні записи заблоковано до апаратної перевірки.",
+   "date": "2026-12-27"
   },
   {
    "package": "ua.andriy.pult",
