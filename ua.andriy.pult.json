@@ -1,12 +1,12 @@
 {
  "package": "ua.andriy.pult",
  "name": "Пульт",
- "versionCode": 10,
- "versionName": "1.4.2",
- "apk": "https://github.com/andriyshapochnik23-stack/andriy-apps/releases/download/pult-1.4.2/Pult-1.4.2.apk",
- "sha256": "184334b91625069f5afc78b4e7b56c92ce921afccb9ccdebac41cca68b8b39e5",
- "size": 1203200,
+ "versionCode": 11,
+ "versionName": "1.4.3",
+ "apk": "https://github.com/andriyshapochnik23-stack/andriy-apps/releases/download/pult-1.4.3/Pult-1.4.3.apk",
+ "sha256": "aef87f2b976f40abb0908ed885b181584781ecd431c1e11ff59cddb3b1ab84f0",
+ "size": 1216704,
  "cert": "4197d11891db50520b5321f877fc44a5f2d38a31dd5af2583fbcaf0233e1cdbe",
- "changelog": "Більша зона тачпада: верх екрана повністю для руху, усі кнопки внизу, чутливість у діалозі. Тачпад — третя вкладка, опції — остання.",
+ "changelog": "Великі клавіші, синхронізація UA/EN з KDE, диктування з підтвердженням, тап 1/2/3 пальцями, прокрутка, подвійний тап із перетягуванням. Версія в опціях автоматична.",
  "date": "2026-12-28"
 }
